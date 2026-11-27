@@ -1,0 +1,16 @@
+.env
+.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+allure-results/
+allure-report/
+allure-failure-results/
+allure-failure-report/
+demo-results/
+test-results/
+logs/
+.coverage
+htmlcov/
+
